@@ -20,7 +20,7 @@ With the `Timeline` panel selected:
 
 ## Cut
 
-"Ripple" means the clips after the edit move over to fill the space, so no gap is left. A plain delete (`⌫`) leaves a gap. Undo a mistake with `Edit > Undo` (`⌘Z`).
+"Ripple" means the clips after the edit move over to fill the space, so no gap is left. A plain delete (`⌫`) leaves a gap.
 
 ### Setup
 
@@ -66,7 +66,3 @@ For long videos, this can be faster than putting the whole video on the timeline
 ## Timeline
 
 - `HOME` / `END`: Move to the beginning / end of the sequence (if a clip is selected, this goes to the beginning or end of the selected clip, unselect with `⎋`)
-
-## Essentials
-
-The shortcuts to learn first: `␣`, `J` / `K` / `L`, `Q`, `W`, `⌘K`, `⇧⌦` (`Ripple Delete`), and `⌘M`.
