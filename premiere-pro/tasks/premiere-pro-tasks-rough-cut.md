@@ -1,4 +1,4 @@
-# Premiere Pro Tasks Trim
+# Premiere Pro Tasks Rough Cut
 
 Cut unwanted footage out of one or more videos on a single timeline, with ripple edits so no gaps are left behind, then export an `.mp4`.
 
