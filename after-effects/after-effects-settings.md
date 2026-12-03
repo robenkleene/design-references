@@ -1,5 +1,9 @@
 # After Effects Settings
 
 - `After Effects > Settings... > General`: Toggle off `Enable Home Screen` (this is the startup screen).
-- `After Effects > Settings... > Scripting & Expressions...`: Toggle off `Warn User When Executing Files` (this shows a popup every time a script is executed)
-- `HDTV 1080 29.97` makes a decent starting preset. It's `1920x1080`, and `~30fps`.
+
+## Under `After Effects > Settings... > Scripting & Expressions...`
+
+- Toggle off `Warn User When Executing Files` (this shows a popup every time a script is executed)
+- Toggle on `Allow Scripts to Write Files and Access Network`, without it, a script that writes a file stops with an error dialog
+- Toggle off `Warn User When Executing Files`, which otherwise shows a dialog every time a script runs
