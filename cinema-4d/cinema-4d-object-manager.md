@@ -1,5 +1,6 @@
 # Cinema 4D Object Manager
 
+- `↩`: Rename object
 - To duplicate an object, just use `⌘C` then `⌘V`
 - `⌥G`: Wrap current selection in a `Null`
 - `S`: Scroll to first active in object manager

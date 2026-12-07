@@ -1,6 +1,6 @@
 # Cinema 4d Redshift Shader Graph Nodes
 
-- `⇧C`: Create a node
+- `⇧C`, double-click background: Create a node
 
 ## Texture
 
