@@ -4,7 +4,14 @@
 - `⇧V`: Toggle view settings
 - On each viewport you can choose between `Top`, `Bottom`, `Perspective`, etc... under `Cameras`.
 - `View > Frame Default`: Reset the camera to the default position
-- `S`: Center the selected object in the viewport
+
+## Objects
+
+- `O`: Frame selected objects (center and fill the viewport with the selected objects)
+- `S`: Frame selected elements (center the selected objects, or the selected polygons/edges/points in component modes; note the viewport needs to be focused, since `S` over the Object Manager scrolls to the selection instead)
+- `H`: Frame geometry (fit all objects except lights and cameras in the viewport)
+- `⌥` + `S`/`O`/`H`: Frame in all viewports instead of only the active one
+- `⇧⌘Z`: Undo view (each viewport has its own view undo history)
 
 ## Viewport HUD
 
