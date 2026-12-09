@@ -2,6 +2,7 @@
 
 - `C` / `double-click` canvas: Add node (double-clicking the canvas can be better because it means you don't have to worry about focus)
 - `L` / `⇧L`: Arrange selected / all nodes
+- Click the lock icon in the upper right to lock a `Node Editor` panel to a material (e.g., to view two materials side-by-side)
 
 ## Zoom
 
