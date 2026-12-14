@@ -18,7 +18,7 @@ These work in both the `Source Monitor` and `Program Monitor`.
 
 ## Insert
 
-- `,`: Insert (insert a clip from the `Source Monitor` to the `Program Monitor`)
+- `,`: Insert (insert a clip from the `Source Monitor` to the `Program Monitor`) Note this won't work if there's no sequence in the `Program Monitor` yet, in that case, just drag the clip from the `Source Monitor` to the `Program Monitor` and it will create a sequence.
 
 Clips are inserted at the playhead unless the `Program Monitor` has an in or out point. If it has an in point only, it's inserted at the in point, if it has an out point only, it inserts the clip so it ends at the out point. With both an in and out point, it will normally open `Fit Clip` unless the durations match in which case it will be directly inserted.
 
