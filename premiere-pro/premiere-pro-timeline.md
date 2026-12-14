@@ -29,11 +29,11 @@ It's called "ripple" because the effect of the edit "ripples" to affect other cl
 
 ### In & Out Point
 
-- `I`: Mark in point 
+- `I`: Mark in point
 - `O`: Mark out point
-- `⌥I`: Clear in point 
-- `⌥O`: Clear out point 
-- `⌥X`: Clear in and out point 
+- `⌥I`: Clear in point
+- `⌥O`: Clear out point
+- `⌥X`: Clear in and out point
 
 Using a combination of `j` / `l`, `←` / `→`, and `i`, `o`, `,` to make quick fine-grained edits.
 
