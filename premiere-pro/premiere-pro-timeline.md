@@ -13,8 +13,9 @@ These work in both the `Source Monitor` and `Program Monitor`.
 - `⇧HOME` or `↑` / `⇧END` or `↓`: Move the playhead to the beginning / end of the clip
 - `↩`: Play from the beginning
 - `␣`: Play/pause
-- `J` / `L`: Move backward or forward
+- `J` / `L`: Move backward / forward
 - `K`: Pause
+- `K J` / `K L`: Play in slow motion backward / forward
 
 ## Insert
 
