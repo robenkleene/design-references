@@ -1,6 +1,11 @@
 # Premiere Pro Timeline
 
-These work in both the `Source Monitor` and `Program Monitor`
+- `Source Monitor`: The view of footage that's not in the timeline
+- `Program Monitor`: The view of footage that's in the timeline
+
+These work in both the `Source Monitor` and `Program Monitor`.
+
+## Playback
 
 - `←` / `→`: Move the playhead backward / forward by one frame
 - `⇧←` / `⇧→`: Move the playhead backward / forward by five frames
@@ -8,24 +13,28 @@ These work in both the `Source Monitor` and `Program Monitor`
 - `⇧HOME` or `↑` / `⇧END` or `↓`: Move the playhead to the beginning / end of the clip
 - `↩`: Play from the beginning
 - `␣`: Play/pause
+- `J` / `L`: Move backward or forward
+- `K`: Pause
+
+## Insert
+
+- `,`: Insert (insert a clip from the `Source Monitor` to the `Program Monitor`)
+
+Clips are inserted at the playhead unless the `Program Monitor` has an in or out point. If it has an in point only, it's inserted at the in point, if it has an out point only, it inserts the clip so it ends at the out point. With both an in and out point, it will normally open `Fit Clip` unless the durations match in which case it will be directly inserted.
+
+## Delete
+
+These only work in the `Program Monitor`. "Ripple" is called that because the effect of the edit "ripples" to affect other clips.
+
+- `Q`: Ripple delete before playhead
+- `W`: Ripple delete after playhead
+- `⇧⌦`: Ripple delete marked
+- `'`: Extract (remove the marked in-out range and close the gap)
+- `;`: Lift (remove the marked in-out range and leave the gap)
 
 ## Time Code
 
 The time code can be selected, cut, copied, and edited like a text field. `-<frame-count>` / `+<frame-count>` will jump backward / forward by that many frames.
-
-## Secondary
-
-- `J` / `L`: Move backward or forward
-- `K`: Pause
-- `'` or `⇧⌦`: Extract (ripple delete marked)
-
-### Delete
-
-It's called "ripple" because the effect of the edit "ripples" to affect other clips.
-
-- `Q`: Ripple delete before playhead
-- `W`: Ripple delete after playhead
-- `'` or `⇧⌦`: Extract (ripple delete marked)
 
 ### In & Out Point
 
@@ -37,10 +46,9 @@ It's called "ripple" because the effect of the edit "ripples" to affect other cl
 
 Using a combination of `j` / `l`, `←` / `→`, and `i`, `o`, `,` to make quick fine-grained edits.
 
-## Editing
+## Split
 
 - `⌘K`: Split clip
-- `S`: Toggle Snap
 
 ## Paste
 
