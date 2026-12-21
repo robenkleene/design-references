@@ -1,5 +1,7 @@
 # Photoshop Fill
 
+- `D`: Set foregrounds colors to black and white
+- `X`: Swap foreground and background colors
 - `⌘⌫`: Fill with background color
 - `⌥⌫`: Fill with foreground color
 - `Edit > Content-Aware Fill...`, right-click in selection and choose `Content-Aware Fill...`
