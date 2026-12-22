@@ -1,6 +1,5 @@
 # Premiere Pro Window Management
 
-
 - `⇧1`: Project panel
 - `⇧2`: Source Monitor
 - `⇧3`: Timeline

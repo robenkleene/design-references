@@ -5,6 +5,10 @@
 
 These work in both the `Source Monitor` and `Program Monitor`.
 
+## Source Monitor
+
+- `Wrench Icon > Loop`: Toggle looping
+
 ## Playback
 
 - `←` / `→`: Move the playhead backward / forward by one frame
